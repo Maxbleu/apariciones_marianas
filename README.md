@@ -2,6 +2,8 @@
 
 Un planeta Tierra interactivo, en español, que sitúa más de mil lugares donde se ha contado una aparición de la Virgen María, cada uno con su estado ante la Iglesia.
 
+**Web:** <https://apariciones-marianas.vercel.app>
+
 ## Archivos
 
 | Archivo | Contenido |
