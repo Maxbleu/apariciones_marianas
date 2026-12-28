@@ -1,0 +1,47 @@
+.herramientas {
+  position: fixed;
+  z-index: 4;
+  top: max(36px, env(safe-area-inset-top, 0px));
+  right: max(44px, env(safe-area-inset-right, 0px));
+  display: flex;
+  gap: 8px;
+  /* se anima al abrir la página */
+  will-change: opacity;
+}
+
+.herramientas button {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 1px solid rgb(var(--oro-rgb) / 0.5);
+  background: rgb(var(--noche-rgb) / 0.62);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+}
+
+.herramientas button:hover {
+  background: rgb(40 46 96 / 0.86);
+}
+
+.herramientas svg {
+  width: 19px;
+  height: 19px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+}
+
+.herramientas span {
+  font: 400 21px/1 var(--romana);
+  transform: translateY(-1px);
+}
+
+@media (max-width: 1199px) {
+  .herramientas {
+    top: max(18px, env(safe-area-inset-top, 0px));
+    right: 16px;
+  }
+}

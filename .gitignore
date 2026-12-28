@@ -1,0 +1,12 @@
+# Dependencias y resultado de la compilación
+node_modules
+dist
+
+# Ajustes locales
+*.local
+.env*
+.vercel
+.DS_Store
+.idea
+.vscode
+*.log

@@ -1,0 +1,73 @@
+.controles {
+  display: flex;
+  gap: 12px;
+  pointer-events: auto;
+}
+
+.controles__modo {
+  display: flex;
+}
+
+.controles__zoom {
+  display: flex;
+  padding: 3px;
+  border: 1px solid rgb(var(--oro-rgb) / 0.5);
+  border-radius: 999px;
+  background: rgb(var(--noche-rgb) / 0.62);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+}
+
+.controles__zoom button {
+  width: 44px;
+  padding: 0;
+  font-size: 22px;
+  line-height: 1;
+}
+
+.controles__zoom svg {
+  width: 19px;
+  height: 19px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+}
+
+/* ---- RubberSegment con el aspecto de la web ---- */
+
+/* el borde va como sombra interior porque RubberSegment mide desde el borde exterior */
+.controles .rubber-segment {
+  box-shadow: inset 0 0 0 1px rgb(var(--oro-rgb) / 0.5);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+}
+
+.controles .rubber-segment__item {
+  height: 38px;
+  min-width: 0;
+  padding: 0 16px;
+  font: 500 15px/1 var(--serif);
+  letter-spacing: 0;
+  opacity: 1;
+}
+
+.controles .rubber-segment__item[aria-checked='false']:hover {
+  background: rgb(var(--oro-rgb) / 0.16);
+}
+
+.controles .rubber-segment__item:focus-visible {
+  outline: 2px solid var(--marfil);
+  outline-offset: 2px;
+}
+
+@media (max-width: 1199px) {
+  .controles {
+    flex: 1 1 100%;
+    justify-content: space-between;
+  }
+
+  .controles__zoom button {
+    width: 40px;
+  }
+}

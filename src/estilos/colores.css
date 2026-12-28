@@ -1,0 +1,17 @@
+/*
+ * Paleta: noche ultramar, pan de oro y marfil, los colores de los mapas pintados del Vaticano.
+ * Cada color va en canales sueltos para poder darle transparencia: rgb(var(--oro-rgb) / 0.5).
+ */
+:root {
+  color-scheme: dark;
+
+  --noche-rgb: 7 12 51;
+  --oro-rgb: 217 178 95;
+  --marfil-rgb: 244 236 216;
+
+  --noche: rgb(var(--noche-rgb));
+  --oro: rgb(var(--oro-rgb));
+  --marfil: rgb(var(--marfil-rgb));
+  /* azul de la letra sobre el oro */
+  --tinta: #0b1450;
+}

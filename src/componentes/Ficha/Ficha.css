@@ -1,0 +1,85 @@
+.ficha {
+  position: fixed;
+  z-index: 3;
+  top: max(92px, calc(env(safe-area-inset-top, 0px) + 56px));
+  right: max(44px, env(safe-area-inset-right, 0px));
+  display: flex;
+  width: 340px;
+  max-height: calc(100% - 242px);
+  padding: 0;
+  border-radius: 14px;
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+}
+
+.ficha[hidden] {
+  display: none;
+}
+
+.ficha__contenido {
+  position: relative;
+  flex: 1;
+  /* un píxel más por el borde, que SpotlightCard dibuja por dentro */
+  padding: 19px 21px 17px;
+  overflow: auto;
+}
+
+.ficha .boton-cerrar {
+  top: 5px;
+  right: 5px;
+}
+
+.ficha__estado {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin: 0 44px 8px 2px;
+  color: var(--oro);
+  font-size: 14px;
+}
+
+.ficha dl {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 5px 14px;
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.4;
+}
+
+.ficha dl > div {
+  display: contents;
+}
+
+.ficha dt {
+  color: rgb(var(--marfil-rgb) / 0.6);
+}
+
+.ficha dd {
+  margin: 0;
+}
+
+.ficha__nota {
+  margin: 12px 0 0;
+  font-size: 15px;
+  line-height: 1.45;
+}
+
+.ficha__explicacion {
+  margin: 10px 0 0;
+  color: rgb(var(--marfil-rgb) / 0.62);
+  font-size: 13.5px;
+  line-height: 1.4;
+}
+
+/* en pantallas estrechas ocupa la parte de abajo */
+@media (max-width: 1199px) {
+  .ficha {
+    top: auto;
+    left: 12px;
+    right: 12px;
+    bottom: max(12px, env(safe-area-inset-bottom, 0px));
+    width: auto;
+    max-height: 46%;
+  }
+}
