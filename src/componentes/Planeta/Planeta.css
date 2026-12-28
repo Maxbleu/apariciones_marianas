@@ -1,0 +1,41 @@
+.planeta__lienzo,
+.planeta__rotulos {
+  position: fixed;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.planeta__lienzo {
+  outline: none;
+  cursor: grab;
+  /* los gestos los atiende src/planeta/gestos.js, no el navegador */
+  touch-action: none;
+}
+
+.planeta__lienzo:active {
+  cursor: grabbing;
+}
+
+.planeta__lienzo:focus-visible {
+  outline: 2px solid var(--oro);
+  outline-offset: -4px;
+}
+
+.planeta__rotulos {
+  pointer-events: none;
+}
+
+.etiqueta {
+  position: fixed;
+  z-index: 2;
+  max-width: 260px;
+  padding: 5px 10px;
+  border: 1px solid rgb(var(--oro-rgb) / 0.45);
+  border-radius: 8px;
+  background: rgb(var(--noche-rgb) / 0.9);
+  font-size: 14px;
+  line-height: 1.3;
+  pointer-events: none;
+}

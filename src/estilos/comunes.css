@@ -1,0 +1,48 @@
+/* Piezas que usan varios componentes: los botones y el punto de color de cada estado */
+
+button {
+  height: 38px;
+  padding: 0 16px;
+  border: 0;
+  border-radius: 999px;
+  background: none;
+  color: var(--marfil);
+  font: 500 15px/1 var(--serif);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition:
+    background 0.25s,
+    color 0.25s;
+}
+
+button:hover {
+  background: rgb(var(--oro-rgb) / 0.16);
+}
+
+button:active {
+  background: rgb(var(--oro-rgb) / 0.3);
+}
+
+button:focus-visible {
+  outline: 2px solid var(--marfil);
+  outline-offset: 2px;
+}
+
+/* aspa de cerrar de la ficha y de la ventana de información */
+.boton-cerrar {
+  position: absolute;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  font-size: 24px;
+}
+
+.punto {
+  flex: none;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 2px var(--noche),
+    0 0 0 3px rgb(var(--marfil-rgb) / 0.35);
+}
