@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="am-titulo">
+  <title id="am-titulo">Apariciones Marianas</title>
+  <!-- Versión simplificada de icono.svg, pensada para verse a 16 píxeles. -->
+  <defs>
+    <radialGradient id="am-sol" cy=".42" r=".6"><stop stop-color="#fff0c0"/><stop offset=".6" stop-color="#f6d27c"/><stop offset="1" stop-color="#e3b14a"/></radialGradient>
+    <clipPath id="am-marco"><circle cx="256" cy="256" r="256"/></clipPath>
+  </defs>
+  <g clip-path="url(#am-marco)">
+    <path fill="url(#am-sol)" d="M0 0h512v512H0Z"/>
+    <g transform="translate(-304 -52) scale(2.8)">
+      <path fill="#1c3fae" d="M200 34c31 0 44 24 43 54-1 20 3 34 17 48 14 12 21 40 24 70v-2H116v2c3-30 10-58 24-70 14-14 18-28 17-48-1-30 12-54 43-54"/>
+      <path fill="#fffaf0" d="M200 48c21 0 31 18 31.5 40 .5 18-5.5 31-13.5 42 9 26 16 50 22 76h-80c6-26 13-50 22-76-8-11-14-24-13.5-42C169 66 179 48 200 48"/>
+      <path fill="#f4cfae" d="M200 66c12 0 20 12 19.5 27-.5 14-9.5 26-19.5 26s-19-12-19.5-26C180 78 188 66 200 66"/>
+      <path fill="#4a2d18" d="M200 58c-16 0-23.5 14-23 33 .3 9 2 16 5 21-.5-15 3-30 18-38.5C215 82 218.5 97 218 112c3-5 4.7-12 5-21 .5-19-7-33-23-33"/>
+      <path fill="none" stroke="#4a2d18" stroke-width="2" stroke-linecap="round" d="M188 94q4 3 8 .5m8 0q4 2.5 8-.5"/>
+      <path fill="none" stroke="#b9655b" stroke-width="2.2" stroke-linecap="round" d="M196.5 108q3.5 2 7 0"/>
+    </g>
+  </g>
+</svg>
